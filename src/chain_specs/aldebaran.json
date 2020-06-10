@@ -4,14 +4,7 @@
   "bootNodes": [
     "/dns4/bootnode-1.polymesh.live/tcp/30333/p2p/QmXUR6hnE8ytLdGqFhyqmiTrWz6yXKZDaN6V1ERfWrA2yd",
     "/dns4/bootnode-2.polymesh.live/tcp/30333/p2p/QmP4rDRqobttTvKtWjdjR8HsbggjzcYY2T9HETDET47CyM",
-    "/dns4/bootnode-3.polymesh.live/tcp/30333/p2p/QmWcCgbaTGgm1StcdKoet93mr4zinzdTD8GDwHeHgJMKwn",
-    "/dns4/bootnode-4.polymesh.live/tcp/30333/p2p/QmdWtB1MJwC9ccMaNApmWwZ7pZ36i17bsTqXDvBLaX1StH",
-    "/dns4/bootnode-5.polymesh.live/tcp/30333/p2p/QmZjFgtamytyUMt6GeEnHruXw6EeJXQND1v913akW8FwYE",
-    "/dns4/bootnode-6.polymesh.live/tcp/30333/p2p/QmTJbqMY5r7Jr9nSrDMD2cMuZW5ksuFEbSyEYjroP1XFbd",
-    "/dns4/bootnode-7.polymesh.live/tcp/30333/p2p/QmWeSy8g6QBuxJNQ4AnxPcZn7hrf811oRLHPDXyMBYtN39",
-    "/dns4/bootnode-8.polymesh.live/tcp/30333/p2p/QmVz3Ps1AwnsBUH4vW2LNUYj6dkZd3MWBMywRPFrcoxSmj",
-    "/dns4/bootnode-9.polymesh.live/tcp/30333/p2p/QmPXWoQxCgdb4fx3D9XdA8Poc6j6mbJv1wcTbZnnpXmFAM",
-    "/dns4/bootnode-10.polymesh.live/tcp/30333/p2p/QmcsMMst8qakEhUe3znZtxjLJjPCuBALHdW8t1MkHbZwWU"
+    "/dns4/bootnode-3.polymesh.live/tcp/30333/p2p/QmWcCgbaTGgm1StcdKoet93mr4zinzdTD8GDwHeHgJMKwn"
   ],
   "telemetryEndpoints": [
     [
