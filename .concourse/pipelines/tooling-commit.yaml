@@ -35,7 +35,7 @@ resources:
       driver: git
       uri: git@github.com:polymathnetwork/concourse-semver-tracking
       branch: master
-      file: polymesh/tooling-version
+      file: polymesh/alcyone-version
       private_key: ((github-polymathnetwork-concourse-semver-tracking.id_rsa))
   - name: slack-polymesh
     type: slack-notifier
@@ -49,7 +49,7 @@ jobs:
     plan:
       - put: semver-git-polymesh
         params:
-          pre: tooling
+          bump: patch
       - get: git-polymesh
         params:
           list_changed_files: true
