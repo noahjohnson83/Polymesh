@@ -3,9 +3,9 @@
   "id": "alcyone",
   "chainType": "Live",
   "bootNodes": [
-    "/dns4/alcyone-bootnode-1.polymesh.live/tcp/30333/p2p/QmTJbqMY5r7Jr9nSrDMD2cMuZW5ksuFEbSyEYjroP1XFbd",
-    "/dns4/alcyone-bootnode-2.polymesh.live/tcp/30333/p2p/QmWeSy8g6QBuxJNQ4AnxPcZn7hrf811oRLHPDXyMBYtN39",
-    "/dns4/alcyone-bootnode-3.polymesh.live/tcp/30333/p2p/QmVz3Ps1AwnsBUH4vW2LNUYj6dkZd3MWBMywRPFrcoxSmj"
+    "/dns4/alcyone-bootnode-1.polymesh.live/tcp/30333/p2p/12D3KooWBonPLCwyEBZb2nQCswqgqSdTq99dMmeDFSuoQaV4uba8",
+    "/dns4/alcyone-bootnode-2.polymesh.live/tcp/30333/p2p/12D3KooWEFpdoDsSBbM6TVihtDwv6F4HsWd42PCL8odxEKrnbUa9",
+    "/dns4/alcyone-bootnode-3.polymesh.live/tcp/30333/p2p/12D3KooWPE1RcqYZVgTXzqftVpoyZnHmYJdHTgrfnP3NeMRAkUMk"
   ],
   "telemetryEndpoints": [
     [
