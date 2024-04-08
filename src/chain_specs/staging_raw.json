@@ -3,9 +3,15 @@
   "id": "staging",
   "chainType": "Development",
   "bootNodes": [
-    "/ip4/5.9.116.125/tcp/45442/p2p/12D3KooWRVqrd6mb2VCrTDB9wkweMTRtc447MSauXqG6b16R5xjN"
+    "/dns4/staging-bootnode-001.polymesh.dev/tcp/443/wss/p2p/12D3KooWPA1gm34eNtn6rDnNtGdXvRKoC7ban1t8yh8n7VTCGbD8",
+    "/dns4/staging-bootnode-001.polymesh.dev/tcp/30333/p2p/12D3KooWPA1gm34eNtn6rDnNtGdXvRKoC7ban1t8yh8n7VTCGbD8"
   ],
-  "telemetryEndpoints": null,
+  "telemetryEndpoints": [
+    [
+      "/dns/telemetry.polymesh.network/tcp/443/x-parity-wss/%2Fsubmit%2F",
+      0
+    ]
+  ],
   "protocolId": null,
   "properties": {
     "ss58Format": 42,
