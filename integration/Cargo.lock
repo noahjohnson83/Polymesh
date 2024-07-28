@@ -2267,12 +2267,14 @@ name = "integration"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "async-trait",
  "log",
  "polymesh-api",
  "polymesh-api-tester",
  "sp-core",
  "sp-keyring",
  "sp-runtime",
+ "sp-weights",
  "tokio",
 ]
 
@@ -3090,9 +3092,9 @@ dependencies = [
 
 [[package]]
 name = "polymesh-api-client"
-version = "3.5.0"
+version = "3.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8eeaf5221a7283339f60dc17fcfd8abc62108276963d1cf47c632066dbd98b99"
+checksum = "5eda1ebfa288f984c2a332d7e0c3714623a788557a668b42446fad3a5b3da015"
 dependencies = [
  "async-stream",
  "async-trait",
@@ -3123,9 +3125,9 @@ dependencies = [
 
 [[package]]
 name = "polymesh-api-client-extras"
-version = "3.2.0"
+version = "3.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f21ecaf5b50c8f808a167df705cece07aa9dc973cf731d20cdc27f03aedbb858"
+checksum = "e1e3da0ff656375b37bb232d8498792b2a75b2998cd98d0657bb0d8b465d3374"
 dependencies = [
  "parity-scale-codec",
  "polymesh-api",
@@ -3186,9 +3188,9 @@ dependencies = [
 
 [[package]]
 name = "polymesh-api-tester"
-version = "0.3.1"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "74270723df9844203cda39be9553fa8c27c37dcda1de074063690258a6260d16"
+checksum = "b7f172df8668a16b6ccdb1c3814a08b0637d9af69507ade347812dc92033a1bf"
 dependencies = [
  "async-trait",
  "env_logger 0.9.3",
